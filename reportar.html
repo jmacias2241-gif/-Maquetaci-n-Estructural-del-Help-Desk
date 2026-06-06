@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Reportar Incidente</title>
+</head>
+<body>
+
+    <header>
+        <img src="assets/img/logo-utm.png" alt="Logo de la Universidad Técnica de Manabí" width="150">
+        
+        <h1>Sistema de Help Desk - UTM</h1>
+        <p>Gestión de Incidentes Tecnológicos</p>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html">Reportar Incidente</a></li>
+                <li><a href="tickets.html">Listado de Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulario de Ingreso de Incidentes</h2>
+            <p>Por favor, complete todos los campos requeridos para registrar el fallo en el sistema.</p>
+            
+            <form action="#" method="POST">
+                
+                <p>
+                    <label for="titulo">Título del Incidente:</label><br>
+                    <input type="text" id="titulo" name="titulo" required placeholder="Ej. Caída de enlace de fibra óptica">
+                </p>
+
+                <p>
+                    <label for="categoria">Categoría del Fallo:</label><br>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">-- Seleccione una Categoría --</option>
+                        <option value="red">Red</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Nivel de Prioridad:</legend>
+                    
+                    <input type="radio" id="prioridad-alta" name="prioridad" value="alta" checked>
+                    <label for="prioridad-alta">Alta</label><br>
+                    
+                    <input type="radio" id="prioridad-media" name="prioridad" value="media">
+                    <label for="prioridad-media">Media</label><br>
+                    
+                    <input type="radio" id="prioridad-baja" name="prioridad" value="baja">
+                    <label for="prioridad-baja">Baja</label>
+                </fieldset>
+
+                <p>
+                    <label for="descripcion">Descripción detallada:</label><br>
+                    <textarea id="descripcion" name="descripcion" rows="5" cols="40" required placeholder="Describa el comportamiento o equipos afectados..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Registrar Ticket</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Universidad Técnica de Manabí - Desarrollo de Sistemas Informáticos</p>
+    </footer>
+
+</body>
+</html>

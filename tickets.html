@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Listado de Tickets</title>
+</head>
+<body>
+
+    <<header>
+        <img src="assets/img/logo-utm.png" alt="Logo de la Universidad Técnica de Manabí" width="150">
+        
+        <h1>Sistema de Help Desk - UTM</h1>
+        <p>Gestión de Incidentes Tecnológicos</p>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html">Reportar Incidente</a></li>
+                <li><a href="tickets.html">Listado de Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Tickets de Soporte Registrados</h2>
+            <p>A continuación se muestran los incidentes activos bajo supervisión técnica.</p>
+            
+            <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                <caption style="font-weight: bold; padding: 10px;">Control de Incidentes Activos</caption>
+                <thead>
+                    <tr style="background-color: #f2f2f2;">
+                        <th style="border: 1px solid black; padding: 8px;">ID</th>
+                        <th style="border: 1px solid black; padding: 8px;">Título del Incidente</th>
+                        <th style="border: 1px solid black; padding: 8px;">Categoría</th>
+                        <th style="border: 1px solid black; padding: 8px;">Prioridad</th>
+                        <th style="border: 1px solid black; padding: 8px;">Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">001</td>
+                        <td style="border: 1px solid black; padding: 8px;">Corte de enlace de fibra óptica</td>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">Red</td>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">Alta</td>
+                        <td style="border: 1px solid black; padding: 8px;">Fallo físico en el cableado del nodo troncal central.</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">002</td>
+                        <td style="border: 1px solid black; padding: 8px;">Fallo de réplica distribuida</td>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">Software</td>
+                        <td style="border: 1px solid black; padding: 8px; text-align: center;">Media</td>
+                        <td style="border: 1px solid black; padding: 8px;">Latencia alta en las consultas síncronas de la base de datos.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Universidad Técnica de Manabí - Desarrollo de Sistemas Informáticos</p>
+    </footer>
+
+</body>
+</html>
